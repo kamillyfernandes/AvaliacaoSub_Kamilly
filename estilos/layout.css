@@ -1,0 +1,213 @@
+
+   * {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6e6e6; 
+    color: #2c3e50;
+}
+
+
+header {
+    background-color: rgb(24, 107, 52); 
+    color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100px;
+    z-index: 1100;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+header h1 {
+    margin-left: 20px;
+    font-size: 24px;
+}
+
+
+nav {
+    background-color: rgb(60, 158, 93); 
+    padding: 15px;
+    margin-top: 100px;
+    width: 100%;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+
+aside {
+    width: 25%;
+    float: left;
+    background-color: rgb(222, 240, 228); 
+    padding: 20px;
+    margin: 20px 0 20px 2%;
+    border-radius: 8px;
+}
+
+aside h3 {
+    color: rgb(0, 100, 8);
+    margin-bottom: 15px;
+}
+
+aside ul {
+    list-style: none;
+}
+
+aside ul li {
+    margin-bottom: 10px;
+}
+
+aside ul li a {
+    color:rgb(0, 100, 8);
+    text-decoration: none;
+}
+
+aside ul li a:hover {
+    text-decoration: underline;
+}
+
+main {
+    width: 68%;
+    float: right;
+    background-color: #ffffff;
+    padding: 30px;
+    margin: 20px 2% 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+main h2 {
+    color: rgb(24, 107, 52);
+    margin-bottom: 15px;
+}
+
+main p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+main ul {
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+main ul li {
+    margin-bottom: 5px;
+}
+
+.foto-post img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+figcaption {
+    font-size: 14px;
+    color: #75caec;
+    margin-top: 5px;
+    font-style: italic;
+}
+
+.espaco-artigo {
+    margin-top: 40px;
+}
+
+
+footer {
+    background-color: rgb(10, 73, 31);
+    color: rgb(215, 238, 222);
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    clear: both;
+    margin-top: 20px;
+}
+
+
+/* Remove as bolinhas da lista e coloca os itens lado a lado */
+.redes-rodape {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;         /* Faz os LI ficarem na horizontal */
+    justify-content: center; /* Centraliza a lista inteira no meio do rodapé */
+    gap: 20px;             /* Dá um espaçamento perfeito entre cada rede social */
+}
+
+/* Formatação do texto de cada link dentro do LI */
+.redes-rodape li a {
+    color: rgb(215, 238, 222); /* Cor verde clarinha combinando com a identidade */
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+/* Efeito ao passar o mouse por cima do link */
+.redes-rodape li a:hover {
+    color: #ffffff;            /* Transiciona para branco puro */
+    text-decoration: underline; /* Destaca com o sublinhado */
+}
+
+@media (max-width: 768px) {
+    header {
+        position: relative;
+        height: auto;
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+    }
+
+    nav {
+        margin-top: 0;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    aside, main {
+        float: none;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .foto-post img {
+        max-width: 100%;
+    }
+}

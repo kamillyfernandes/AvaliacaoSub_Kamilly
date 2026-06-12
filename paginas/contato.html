@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAção - Contato</title>
+    <link rel="short icon" href="../midia/incone.ico">
+    <link rel="stylesheet" type="text/css" href="../estilos/layout.css">
+    <link rel="stylesheet" type="text/css" href="../estilos/pagSobre.css">
+    <link rel="stylesheet" href="../estilos/formulario.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rouge+Script&display=swap" rel="stylesheet">
+       
+</head>
+
+<body>
+    <header>
+        <figure>
+            <img class="logo" src="../midia/logotipo.png" alt="Logo EcoAção">
+        </figure>
+        <h1>Portal EcoAção</h1> 
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="../index.html">Página principal</a></li> 
+            <li><a href="./sobre.html">Sobre</a></li>
+            <li><a href="contato.html">Contatos</a></li>
+        </ul>
+    </nav>
+
+    <main>
+       
+        <form id="formulario">
+
+            
+            <fieldset>
+           
+                <legend>CONTATE-NOS:</legend>
+                <label for="ipNome">Nome*</label>
+                <input type="text" id="ipNome" required placeholder="Digite seu nome">
+    
+                <label for="ipEmail">Email*</label>
+                <input type="email" id="ipEmail" required placeholder="Digite seu email">
+    
+                <label for="ipTelefone">Telefone</label>
+                <input type="tel" id="ipTelefone" placeholder="Digite seu telefone">    
+    
+                <label for="ipEndereco">Endereço</label>
+                <input type="text" id="ipEndereco" placeholder="Digite seu endereço">
+    
+                <label for="ipDtNascimento">Data de Nascimento</label>
+                <input type="date" id="ipDtNascimento" >
+    
+                <label for="slConheceu">Onde nos conheceu?</label>
+                <select id="slConheceu">
+                    <option value="Amigos">Amigos</option>
+                    <option value="Internet">Internet</option>
+                    <option value="Redes Sociais">Redes Sociais</option>
+                    <option value="Outros">Outros</option>
+                </select>
+    
+                <label for="taMensagem">Mensagem</label>
+                <textarea id="taMensagem" rows="4"></textarea>
+    
+                <label for="ckNovidades">Deseja receber novidades?</label>
+                <input type="checkbox" id="ckNovidades">
+    
+                <button type="button" onclick="enviarDadosForm(event)">Enviar</button>
+            </fieldset>
+        </form>
+    
+        <section id="secaoConfirmacao" style="display: none;">
+            <h2>CONFIRMAÇÃO DOS DADOS</h2>
+            <p id="pNome">Nome: </p>
+            <p id="pEmail">Email: </p>
+            <p id="pTelefone">Telefone: </p>
+            <p id="pEndereco">Endereço: </p>
+            <p id="pData">Data de Nascimento: </p>
+            <p id="pConheceu">Onde nos conheceu: </p>
+            <p id="pMensagem">Mensagem: </p>
+            <p id="pNovidades">Deseja receber novidades? </p>
+            
+            <button type="button" id="btnConfirmarFinal" onclick="concluirEnvio()">[ CONFIRMAR ]</button>
+        </section>
+    </main>
+
+    <aside>
+        <h3>Canais de Apoio</h3>
+        <p>Precisa de ajuda urgente ou quer fechar uma parceria institucional com o nosso portal? Utilize nossos canais oficiais:</p>
+        
+        <ul>
+            <li><strong>E-mail:</strong> contato@ecoacao.org</li>
+            <li><strong>Telefone:</strong> (11) 99999-5555</li>
+        </ul>
+
+        <h3>Atendimento</h3>
+        <p>Nossa equipe de voluntários responde às mensagens nos seguintes horários:</p>
+        <ul>
+            <li>Segunda a Sexta: 08h às 18h</li>
+            <li>Sábado: 09h às 13h</li>
+        </ul>
+
+    
+    </aside>
+
+    <footer>
+        <p>Kamilly da Silva Fernandes &copy; 2026 - Todos os direitos reservados.</p>
+        <ul class="redes-rodape">
+            <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="#" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+    </footer>
+
+    <script src="../script/envioForms.js"></script>
+</body>
+</html>
+
+
